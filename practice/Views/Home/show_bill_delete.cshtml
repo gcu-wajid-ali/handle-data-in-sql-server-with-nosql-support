@@ -1,0 +1,34 @@
+﻿@model List<practice.Models.bill>
+@{
+    ViewBag.Title = "show_bill_delete";
+}
+<h1>Delete Patient Bill</h1>
+
+<table style="width:100%">
+    <tr>
+        <th>Sr</th>
+        <th>patient</th>
+        <th>doctor</th>
+        <th>date</th>
+        <th>amount</th>
+
+    </tr>
+    @{
+        foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.SrNo</td>
+                <td>@item.Patname</td>
+                <td>@item.Drname</td>
+                <td>@item.Date</td>
+                <td>@item.Amount</td>
+                <td>
+                    <a href="/home/delete_bill_record/@item.SrNo">Delete</a>
+                        
+                </td>
+            </tr>
+
+
+        }
+    }
+</table>

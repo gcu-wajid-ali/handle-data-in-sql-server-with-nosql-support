@@ -1,0 +1,33 @@
+﻿
+@{
+    ViewBag.Title = "show_patient_form";
+}
+
+<h2>show_patient_form</h2>
+
+<div>
+
+    <form action="/home/patient_form_process" method="post">
+        <div>
+          <span>ID:</span>  <input type="number" name="SrNo" id="SrNo" /><br />
+        </div>
+        <div>
+            <span>Name:</span>  <input type="text" name="Name" id="Name" /><br />
+        </div>
+        <div>
+            <span>fname:</span><input type="text" name="Fname" id="Fname" /><br />
+        </div>
+        <div>
+            <span>Gender:</span><input type="text" name="Gender" id="Gender" /><br />
+        </div>
+        <div>
+            <span>Address:</span><input type="text" name="Address" id="Address" /><br />
+        </div>
+        <div>
+            <span>Telephone:</span><input type="text" name="Tel" id="Tel" /><br />
+        </div>
+        <div>
+            <input type="submit" name="submit" />
+        </div>
+    </form>
+</div>

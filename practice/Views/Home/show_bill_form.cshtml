@@ -1,0 +1,30 @@
+﻿
+@{
+    ViewBag.Title = "show_bill_form";
+}
+
+<h2>show_bill_form</h2>
+
+<form action="/home/bill_form_process" method="post">
+    <div>
+        <span>SrNo:</span>  <input type="number" name="SrNo" id="SrNo" /><br />
+    </div>
+    <div>
+        <span>PatName:</span>  <input type="text" name="Patname" id="Patname" /><br />
+    </div>
+    <div>
+        <span>Drname:</span><input type="text" name="Drname" id="Drname" /><br />
+    </div>
+    <div>
+        <span>Amount:</span><input type="number" name="Amount" id="Amount" /><br />
+    </div>
+
+    <div>
+        <span>Date:</span><input type="date" name="Date" id="Date" /><br />
+    </div>
+
+    <div>
+        <input type="submit" name="submit" />
+    </div>
+</form>
+</div>

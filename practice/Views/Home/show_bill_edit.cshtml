@@ -1,0 +1,36 @@
+﻿@model List<practice.Models.bill>
+@{
+    ViewBag.Title = "show_bill_edit";
+}
+
+<h2>show_bill_edit</h2>
+
+
+<table style="width:100%">
+    <tr>
+        <th>Sr</th>
+        <th>patient</th>
+        <th>doctor</th>
+        <th>date</th>
+        <th>amount</th>
+
+    </tr>
+    @{
+        foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.SrNo</td>
+                <td>@item.Patname</td>
+                <td>@item.Drname</td>
+                <td>@item.Date</td>
+                <td>@item.Amount</td>
+                <td>
+                    
+                    <a href="/home/edit_bill_record/@item.SrNo">Edit</a><br />
+                </td>
+            </tr>
+
+
+        }
+    }
+</table>

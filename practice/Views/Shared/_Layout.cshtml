@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+</head>
+<body>
+        <div class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                @Html.ActionLink("LifeCare Hospital", "Index", "Home", new { area = "" }, new { @class = "navbar-brand" })
+            </div>
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <li>@Html.ActionLink("Home", "Index", "Home")</li>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Patients<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="~/home/show_hospital">Show Record</a></li>
+                            <li><a href="~/home/show_patient_form">Insert Record</a></li>
+                            <li><a href="~/home/just_edit">Edit Record</a></li>
+                            <li><a href="~/home/just_delete">Delete Record</a></li>
+                            
+                        </ul>
+                    </li>
+
+
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Doctors<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="~/home/show_doctor">Show Record</a></li>
+                            <li><a href="~/home/show_doctor_form">Insert Record</a></li>
+                            <li><a href="~/home/show_doctor_edit">Edit Record</a></li>
+                            <li><a href="~/home/delete_doctors">Delete Record</a></li>
+
+                        </ul>
+                    </li>
+
+
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Patient Diagnosis<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="~/home/show_diagnosis">Show Record</a></li>
+                            <li><a href="~/home/show_diag_form">Insert Record</a></li>
+                            <li><a href="~/home/show_diagnosis_edit">Edit Record</a></li>
+                            <li><a href="~/home/show_diagnosis_delete">Delete Record</a></li>
+
+                        </ul>
+                    </li>
+
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Patient Bill<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="~/home/show_bill">Show Record</a></li>
+                            <li><a href="~/home/show_bill_form">Insert Record</a></li>
+                            <li><a href="~/home/show_bill_edit">Edit Record</a></li>
+                            <li><a href="~/home/show_bill_delete">Delete Record</a></li>
+
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+          
+        </div>
+    </div>
+    
+       
+    <div class="container body-content">
+        @RenderBody()
+        
+      
+    </div>
+    <div class="container-fluid">
+        <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+        <footer style="background:#333; top:900px; color:#eee; padding:20px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-2">
+                        <h6>Copyright &copy; 2017 </h6>
+                    </div>
+                    <div class="col-sm-4">
+                        <h6>About Us</h6>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vel mollis ligula. In tempor orci at mauris gravida, id tristique enim mollis. Ut non lorem quis mi congue laoreet ut eu ligula. Nullam tempor dui nec pharetra lobortis.</p>
+                    </div>
+                    <div class="col-sm-2">
+
+                        <h6>Navigation</h6>
+                        <ul>
+                            <li><a href="#" target="_blank">Home</a></li>
+                            <li><a href="#" target="_blank">Services</a></li>
+                            <li><a href="#" target="_blank">Link</a></li>
+                            <li><a href="#" target="_blank">Contact</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="col-sm-2">
+
+                        <h6>Follow Us</h6>
+                        <ul>
+                            <li><a href="#" target="_blank">Twitter</a></li>
+                            <li><a href="#" target="_blank">Facebook</a></li>
+                            <li><a href="#" target="_blank">Google plus</a></li>
+
+                        </ul>
+                    </div>
+
+                    <div class="col-sm-2">
+                        <h6>coded by <span class="glyphicon glyphicon-heart"></span>Imran</h6>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </footer>
+
+
+
+
+        @Scripts.Render("~/bundles/jquery")
+        @Scripts.Render("~/bundles/bootstrap")
+        @RenderSection("scripts", required: false)
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+﻿@model practice.Models.hospital
+@{
+    ViewBag.Title = "edit_patient";
+}
+
+<h1>edit_patient</h1>
+<div>
+
+    <form action="/home/save_patient" method="post">
+        <div>
+            <input type="hidden" name="SrNo" id="SrNo" value="@Model.SrNo" /><br />
+        </div>
+        <div>
+            NAME:<input type="text" name="Name" id="Name" value="@Model.Name" /><br />
+        </div>
+        <div>
+            F_NAME:<input type="text" name="Fname" id="Fname" value="@Model.Fname" /><br />
+        </div>
+        <div>
+           GENDER:<input type="text" name="Gender" id="Gender" value="@Model.Gender" /><br />
+        </div>
+        <div>
+            ADDRESS:<input type="text" name="Address" id="Address" value="@Model.Address" /><br />
+        </div>
+        <div>
+            TELEPHONE:<input type="text" name="Tel" id="Tel" value="@Model.Tel" /><br />
+        </div>
+        <div>
+            <input type="submit" name="submit" />
+        </div>
+    </form>
+</div>
+

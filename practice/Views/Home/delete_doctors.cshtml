@@ -1,0 +1,57 @@
+﻿@model List<practice.Models.doctors>
+@{
+    ViewBag.Title = "show_doctor";
+}
+
+<
+
+<h1>Delete Record From Doctor Table</h1>
+
+
+
+<table style="width:100%">
+    <tr>
+        <th>Sr</th>
+        <th>Name</th>
+        <th>fname</th>
+        <th>Gender</th>
+        <th>Address</th>
+        <th>Designation</th>
+
+    </tr>
+    @{
+        foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.SrNo</td>
+                <td>@item.Name</td>
+                <td>@item.Fname</td>
+                <td>@item.Gender</td>
+                <td>@item.Address</td>
+                <td>@item.Designation</td>
+
+
+                <td>
+                    <a href="/home/delete_doctor/@item.SrNo">Delete</a>
+                       
+                </td>
+            </tr>
+
+
+        }
+    }
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

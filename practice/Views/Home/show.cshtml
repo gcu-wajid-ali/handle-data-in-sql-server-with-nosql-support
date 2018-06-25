@@ -1,0 +1,46 @@
+﻿@model List<practice.Models.name>
+
+@{
+    ViewBag.Title = "show";
+}
+
+<h1>All the Students With name and Roll No</h1>
+
+
+
+<table style="width:100%">
+    <tr>
+        <th>ID</th>
+        <th>Firstname</th>
+        <th>Lastname</th>
+
+    </tr>
+    @{
+        foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.id</td>
+                <td>@item.first_name</td>
+                <td>@item.second_name</td>
+                <td>
+                    <a href="/home/delete/@item.id">Delete</a>
+                    <a href="/home/edit/@item.id">Edit</a><br />
+                </td>
+            </tr>
+
+
+        }
+    }
+</table>
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,32 @@
+﻿@model practice.Models.bill
+@{
+    ViewBag.Title = "edit_bill_record";
+}
+
+<h2>edit_bill_record</h2>
+
+<div>
+
+    <form action="/home/save_bill" method="post">
+        <div>
+            <input type="hidden" name="SrNo" id="SrNo" value="@Model.SrNo" /><br />
+        </div>
+
+        <div>
+            <input type="text" name="Patname" id="Patname" value="@Model.Patname" /><br />
+        </div>
+        <div>
+            <input type="text" name="Drname" id="Drname" value="@Model.Drname" /><br />
+        </div>
+        <div>
+            <input type="date" name="Date" id="Date" value="@Model.Date" /><br />
+        </div>
+        <div>
+            <input type="number" name="Amount" id="Amount" value="@Model.Amount" /><br />
+        </div>
+        
+        <div>
+            <input type="submit" name="submit" />
+        </div>
+    </form>
+</div>

@@ -1,0 +1,25 @@
+﻿
+@{
+    ViewBag.Title = "form";
+}
+
+<div>
+
+    <form action="/home/diag_form_process" method="post">
+        <div>
+           SrNO: <input type="text" name="SrNo" id="SrNo" /><br />
+        </div>
+        <div>
+           DiagDETAIL <input type="text" name="Diagdetail" id="Diagdetail" /><br />
+        </div>
+        <div>
+           Remark <input type="text" name="Remark" id="Remark" /><br />
+        </div>
+        <div>
+           DiagDate <input type="date" name="Diagdate" id="Diagdate" /><br />
+        </div>
+        <div>
+            <input type="submit" name="submit" />
+        </div>
+    </form>
+</div>

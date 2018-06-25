@@ -1,0 +1,37 @@
+﻿@model practice.Models.diagnosis
+@{
+    Layout = null;
+}
+
+
+@{
+    ViewBag.Title = "edit_doctor";
+}
+
+<h1>Edit_Diagnosis</h1>
+
+<div>
+
+    <form action="/home/save_diagnosis" method="post">
+        <div>
+            <input type="hidden" name="SrNo" id="SrNo" value="@Model.SrNo" /><br />
+        </div>
+        <div>
+            Diagnosis_detail:<input type="text" name="Diagdetail" id="Diagdetail" value="@Model.Diagdetail" /><br />
+        </div>
+
+        <div>
+            Diagnosis_Remark:<input type="text" name="Remark" id="Remark" value="@Model.Remark" /><br />
+        </div>
+
+        <div>
+            Diagnosis_date:<input type="text" name="Diagdate" id="Diagdate" value="@Model.Diagdate" /><br />
+        </div>
+        
+        <div>
+            <input type="submit" name="submit" />
+        </div>
+    </form>
+</div>
+
+

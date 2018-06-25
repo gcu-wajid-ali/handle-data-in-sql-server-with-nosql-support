@@ -1,0 +1,35 @@
+﻿@model List<practice.Models.diagnosis>
+@{
+    ViewBag.Title = "DELETE";
+}
+<h1>Delete Diagnosis</h1>
+<div>
+    <table style="width:100%">
+        <tr>
+            <th>Sr</th>
+            <th>Diagnosis_Detail</th>
+            <th>Remark</th>
+            <th>Date</th>
+
+        </tr>
+        @{
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.SrNo</td>
+                    <td>@item.Diagdetail</td>
+                    <td>@item.Remark</td>
+                    <td>@item.Diagdate</td>
+
+
+                    <td>
+                        <a href="/home/delete_dia/@item.SrNo">Delete</a>
+                         
+                    </td>
+                </tr>
+
+
+            }
+        }
+    </table>
+</div>
