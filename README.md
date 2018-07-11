@@ -1,6 +1,6 @@
 # Handling Data in SQL Server With NoSQL Support
 
-## (1) Create Database in SQL Server:
+##  Create Database in SQL Server:
 <p>Firstly we create table (e.g Hospital) with SrNo column in sample_database.
 Then we create four different columns(Doctors, Patients, PatientDiagnosis, PatientBill) in that database that can store data only
 in JSON format.
@@ -399,7 +399,6 @@ public ActionResult edit_doctor(int id)
 @{
     ViewBag.Title = "edit_doctor";
 }
-
 <h2 style="margin-left:390px;"> Edit Doctor Form</h2>
 <form action="/home/save_doctor" method="post">
     <td><input type="hidden"  name="SrNo" value="@Model.SrNo" id="SrNo" /></td>
@@ -447,3 +446,4 @@ public ActionResult edit_doctor(int id)
     <input type="submit" style="margin-left:450px;" name="submit" />
 </form>
 </code></pre>
+<p>The above mention Methods are using to insert, update, show, delete JSON data in Doctors column. This methods are repeating for all other columns(e.g Patients, PatientDiagnosis etc) to change their JSON data.</p>
