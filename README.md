@@ -1,6 +1,6 @@
 # Handling Data in SQL Server With NoSQL Support
- We created only single table in SQL Server and create columns in it where we are storing data in JSON format.We connect SQL Server it to MVC ASP.Net 
- and update , modify, delete, show that data by hard code queries in SQL Connection. On Front-End JSON data is showing in form of tables which is stored in
+ We created only single table in SQL Server and create columns in it where we are storing data in JSON format.We connect SQL Server  to MVC ASP.Net 
+ and update , modify, delete, show that table's columns data by hard code queries in SQL Connection. On Front-End JSON data is showing in form of tables which is stored in
  form of JSON data in columns.
 ##  Create Database in SQL Server:
 <p>Firstly we create table (e.g Hospital) with SrNo column in sample_database.
