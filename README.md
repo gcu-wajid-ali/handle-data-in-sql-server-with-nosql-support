@@ -80,7 +80,7 @@ public static List<doctors> show_doctor_record()
                     List<doctors> google = new List<doctors>();
                     while (reader.Read() == true)
                     {
-                        doctors n = new doctors();
+                        doctors n = new doctors();    //doctors class in model get and set properties values.
                         n.SrNo = reader.GetInt32(0);
                         n.Name = reader.GetString(1);
                         n.Fname = reader.GetString(2);
