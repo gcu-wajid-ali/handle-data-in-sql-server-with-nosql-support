@@ -27,22 +27,14 @@ namespace practice.Controllers
 
             return View();
         }
-        public ActionResult show()
-        {
-            var obj = db_manager.show_record();
-            return View(obj);
-        }
+       
 
         public ActionResult show_hospital()
         {
             var obj = db_manager_hospital.show_record();
             return View(obj);
         }
-        public  ActionResult show_form()
-        {
-            return View();
-        }
-
+       
         public ActionResult show_patient_form()
         {
             return View();
@@ -55,31 +47,7 @@ namespace practice.Controllers
             return Redirect("~/home/show_hospital");
         }
         [HttpPost]
-        public ActionResult simple_form(name name)
-        {
-
-            db_manager.insert_record(name);
-
-            return Redirect("~/home/show");
-        }
-        public ActionResult delete(int id)
-        {
-            db_manager.delete_patient(id);
-            return Redirect("~/home/show");
-        }
-        public ActionResult edit(int id)
-        {
-            name n = db_manager.edit_product(id);
-
-            return View(n);
-            
-        }
-        public ActionResult save(name n)
-        {
-
-            db_manager.save(n);
-            return Redirect("~/home/show");
-        }
+    
         public ActionResult delete_patient(int id)
         {
             db_manager_hospital.delete_p(id);
