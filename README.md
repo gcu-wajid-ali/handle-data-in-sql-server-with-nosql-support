@@ -58,7 +58,9 @@ of tables.In Front-End application we made four buttons for four columns that we
             return View(obj);
         }
 </code></pre>
-<h4> Model Method Of Doctors to get data from SQL Server </h4>
+<p>When user click on show data then this action will be call and inside that a model class method will be call to get data from SQL Server.Then pass that model data object to 
+ relevent view to show data.</p>
+<h4> Model class Method Of Doctors to get data from SQL Server </h4>
 <code><pre>
 public static List<doctors> show_doctor_record()
         {
@@ -98,7 +100,7 @@ public static List<doctors> show_doctor_record()
             }
         }
 </code></pre>
-<h4> View Method Of Doctors to Show Record </h4>
+<h4> View Method Of Doctors to Show Record to user </h4>
 <code><pre>
 @model List<practice.Models.doctors>
 @{
@@ -149,6 +151,8 @@ public ActionResult delete_doctor(int id)
             return Redirect("~/home/delete_doctors");
         }
 </code></pre>
+<p>On front end when user want to delete some JSON data then it displays  delete option with its instances and when click on it then uper action will be call
+ based on its SrNo , then pass thay SrNo to model class method to delete that instance.</p>
 <h4>Model Method:</h4>
 <code><pre>
         public static int delete_d(int id)
@@ -229,6 +233,8 @@ public ActionResult delete_doctor(int id)
             return View();
         }
 </code></pre>
+<p>When user want to insert data in columns as JSON format then it will call above mention action and , we shows it to form ,then get data
+ through form and pass it to doctor_form_process action and then it will call model class method where it pass users parameters data. </p>
 <h4>View Form</h4>
 <code><pre>
        
@@ -335,6 +341,7 @@ public ActionResult delete_doctor(int id)
             }
         }
 </code></pre>
+<p>To insert data we are calling stored procedure in SQL Server.</p>
 <h2>Update Doctors Data: </h2>
 <h4>Action Method:</h4>
 <code><pre>
@@ -439,5 +446,4 @@ public ActionResult edit_doctor(int id)
     <br />
     <input type="submit" style="margin-left:450px;" name="submit" />
 </form>
-
 </code></pre>
