@@ -303,9 +303,6 @@ public ActionResult delete_doctor(int id)
     <input type="submit" style="margin-left:450px;" name="submit" />
 </form>
 
-
-
-
 </code></pre>
 <h4>Action doctor_form_process</h4>
 <code><pre>
@@ -355,7 +352,7 @@ public ActionResult edit_doctor(int id)
 </code></pre>
 <h4>Model Method:</h4>
 <code><pre>
-        public static doctors edit_p(doctors n)
+        public static doctors edit_d(doctors n)
         {
 
             string s = "data source=.; database = sample_database; integrated security=SSPI";
