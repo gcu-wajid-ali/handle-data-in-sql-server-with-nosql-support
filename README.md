@@ -1,1 +1,0 @@
-#Handling Data in SQL Server with NoSQL Support
