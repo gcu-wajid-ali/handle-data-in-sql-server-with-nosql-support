@@ -48,9 +48,9 @@ of tables.In Front-End application we made four buttons for four columns that we
   using query then we store that properties data in model class where we create its properties using get, set method. Then pass that data in VIEW of related action method
    to show data to users.
 </p>
-### View Doctors Data As Table format From Front-End:
+<h3>View Doctors Data As Table format From Front-End:</h3>
 <p>For Example when user click on doctors show data from front end then it go to its action method called show_doctor and get data as table format and show that data to user using related view.  :</p>
-#### Action Method Of Doctors to Show Record:
+<h4> Action Method Of Doctors to Show Record:</h4>
 <code><pre>
  public ActionResult show_doctor()
         {
@@ -58,7 +58,7 @@ of tables.In Front-End application we made four buttons for four columns that we
             return View(obj);
         }
 </code></pre>
-#### Model Method Of Doctors to  Show Record
+<h4> Model Method Of Doctors to  Show Record </h4>
 <code><pre>
 public static List<doctors> show_doctor_record()
         {
@@ -98,7 +98,7 @@ public static List<doctors> show_doctor_record()
             }
         }
 </code></pre>
-#### View Method Of Doctors to Show Record
+<h4> View Method Of Doctors to Show Record </h4>
 <code><pre>
 @model List<practice.Models.doctors>
 @{
