@@ -49,11 +49,97 @@ of tables.In Front-End application we made four buttons for four columns that we
    to show data to users.
 </p>
 ### View Doctors Data As Table format From Front-End:
+<p>For Example when user click on doctors show data from front end then it go to its action method called show_doctor and get data as table format and show that data to user using related view.  :</p>
+#### Action Method Of Doctors to Show Record:
+<code><pre>
+ public ActionResult show_doctor()
+        {
+            var obj = db_manager_hospital.show_doctor_record();
+            return View(obj);
+        }
+</code></pre>
+#### Model Method Of Doctors to  Show Record
+<code><pre>
+public static List<doctors> show_doctor_record()
+        {
+            string s = "data source=.; database = sample_database; integrated security=SSPI";
+            using (SqlConnection con = new SqlConnection(s))
+            {
+                try
+                {
+                    con.Open();
 
+                    String query = String.Format("Select SrNo,Name, Fname, Gender, Address, Designation from hospital CROSS APPLY OPENJSON(Doctors) WITH(Name varchar(20) '$.Name',Fname varchar(20) '$.Fname',Gender varchar(20) '$.Gender', Address varchar(20) '$.Address',Designation varchar(20) '$.Designation')");
+
+                    SqlCommand cmd = new SqlCommand(query, con);
+                    SqlDataReader reader = cmd.ExecuteReader();
+                    List<doctors> google = new List<doctors>();
+                    while (reader.Read() == true)
+                    {
+                        doctors n = new doctors();
+                        n.SrNo = reader.GetInt32(0);
+                        n.Name = reader.GetString(1);
+                        n.Fname = reader.GetString(2);
+                        n.Gender = reader.GetString(3);
+                        n.Address = reader.GetString(4);
+                        n.Designation = reader.GetString(5);
+
+                        google.Add(n);
+                    }
+
+                    return google;
+                }
+                catch (Exception ex)
+                {
+                    return null;
+                }
+
+
+            }
+        }
+</code></pre>
+#### View Method Of Doctors to Show Record
+<code><pre>
+@model List<practice.Models.doctors>
+@{
+    ViewBag.Title = "show_doctor";
+}
+
+
+<h1>Doctor Table</h1>
+
+
+
+<table style="width:100%">
+    <tr>
+        <th>Sr</th>
+        <th>Name</th>
+        <th>fname</th>
+        <th>Gender</th>
+        <th>Address</th>
+        <th>Designation</th>
+
+    </tr>
+    @{
+        foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.SrNo</td>
+                <td>@item.Name</td>
+                <td>@item.Fname</td>
+                <td>@item.Gender</td>
+                <td>@item.Address</td>
+                <td>@item.Designation</td>
+
+
+            </tr>
+
+
+        }
+    }
+</table>
+
+</code></pre>
 <code><pre>
 
 </code></pre>
-
-
-
-
